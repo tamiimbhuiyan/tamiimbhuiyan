@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamim Bhuiyan</title>
+<style>
+  body { margin:0; background:#0b0b0b; color:#fff; font-family:Arial, sans-serif; }
+  header { padding:50px 20px 30px; text-align:center; }
+  .me { width:120px; height:120px; border-radius:50%; object-fit:cover; border:3px solid #e50914; }
+  h1 { font-size:42px; margin:12px 0 0; color:#e50914; }
+  p.intro { color:#bbb; max-width:600px; margin:12px auto 0; }
+  h2 { padding:0 24px; }
+  .row { display:flex; gap:14px; overflow-x:auto; padding:10px 24px 30px; }
+  .card { flex:0 0 160px; transition:transform .2s; }
+  .card:hover { transform:scale(1.1); }
+  .card img { width:160px; height:240px; object-fit:cover; border-radius:8px; background:#222; }
+  .card span { display:block; margin-top:6px; font-size:14px; }
+</style>
+</head>
+<body>
+<header>
+  <img class="me" src="me.jpg" alt="Tamim">
+  <h1>Tamim Bhuiyan</h1>
+  <p class="intro">I'm Tamim, a student. I love new movies, web series and stories.</p>
+</header>
+
+<h2>Movies I've Watched</h2>
+<div class="row">
+  <div class="card"><img src="movie1.jpg"><span>Movie name 1</span></div>
+  <div class="card"><img src="movie2.jpg"><span>Movie name 2</span></div>
+  <div class="card"><img src="movie3.jpg"><span>Movie name 3</span></div>
+  <div class="card"><img src="movie4.jpg"><span>Movie name 4</span></div>
+</div>
+</body>
+</html>
